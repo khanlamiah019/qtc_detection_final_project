@@ -1,4 +1,4 @@
-# QTc Prolongation Monitor from Single-Lead ECG - Lamiah Khan
+# QTc Prolongation Monitor from Single-Lead ECG
 
 A digital signal processing pipeline that measures the heart-rate-corrected QT interval (QTc) from single-lead ECG and flags clinically significant prolongation. Built as a final project for ECE 5415 at Cornell Tech.
 
